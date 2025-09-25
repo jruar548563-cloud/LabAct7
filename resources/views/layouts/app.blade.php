@@ -11,19 +11,21 @@
             padding: 0;
         }
 
-        html, body {
+  html, body {
     margin: 0;
     padding: 0;
     width: 100%;
     height: 100vh;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(to right, #ff0000, #000000);
+    background: linear-gradient(to right, #0000ff, #000000); /* Blue to black */
     background-repeat: no-repeat;
     background-attachment: fixed;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
+
 
 
       
